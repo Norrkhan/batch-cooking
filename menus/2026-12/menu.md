@@ -10,7 +10,7 @@
 |---|---|---|
 | Carne picada de ternera | 1,6 kg | C4 Albóndigas (todo) |
 | Pechuga de pollo | 1,6 kg | N2 Pollo al ajillo (1,08 kg) + N3 Crema de calabaza (520 g; los 380 g que faltan salen de la bandeja nueva de C3) |
-| Pechuga de pavo | 1,15 kg | N4 Pavo en almendras (1,08 kg) + C7 Guiso de pavo (70 g) |
+| Pechuga de pavo | 1,15 kg | N4 Pavo en almendras (todo; la receta pide 1,08 kg). C7 usa la bandeja nueva entera (~2,06 kg) |
 
 Hay que descongelarlos en la nevera la noche antes de cocinarlos. La miel sobrante no se usa este mes.
 
