@@ -10,7 +10,7 @@
 El **precio de rentabilidad** es el €/kg en Lidl: si Costco lo supera, sale más barato comprar en Lidl.
 
 ### Carne
-| ✓ | Producto | Cantidad | Formato | Precio | €/kg | **Precio de rentabilidad** | Fuente | Para |
+| ✓ | Producto | Cantidad | Formato | Precio | €/kg | Precio de rentabilidad | Fuente | Para |
 |---|---|---|---|---|---|---|---|---|
 | | Contramuslo de pollo deshuesado y sin piel | 4,7 kg | 2 bandejas (~5,7 kg) | ≈ 35,85 € | 6,29 € | **< 7,49 €/kg** (est.) | Ticket Costco 29/09/2026 | C1, C5 · sobra ~1 kg para enero |
 | | Pechuga de pollo | 2,93 kg | 1 bandeja (~2,8–3 kg) | ≈ 17,08 € | 5,89 € | **< 6,09 €/kg** | Ticket Costco 29/09 · Lidl 20/09/2026 | C3 + 380 g para N3 |
@@ -20,12 +20,12 @@ El **precio de rentabilidad** es el €/kg en Lidl: si Costco lo supera, sale m�
 El pavo de Lidl está estimado por debajo del de Costco. Si mañana en Lidl está a menos de 8,99 €/kg y tienen ~2 kg, compradlo allí.
 
 ### Fruta y verdura
-| ✓ | Producto | Cantidad | Formato | Precio | €/kg | **Precio de rentabilidad** | Fuente | Para |
+| ✓ | Producto | Cantidad | Formato | Precio | €/kg | Precio de rentabilidad | Fuente | Para |
 |---|---|---|---|---|---|---|---|---|
 | | Cebolla | 5,5 kg | saco de 5 kg | 6,29 € | 1,26 € | **< 1,39 €/kg** | Ticket Costco 29/09 · Lidl 26/11/2026 | Casi todas (el resto, en Lidl) |
 
 ### Lácteos
-| ✓ | Producto | Cantidad | Formato | Precio | €/l | **Precio de rentabilidad** | Fuente | Para |
+| ✓ | Producto | Cantidad | Formato | Precio | €/l | Precio de rentabilidad | Fuente | Para |
 |---|---|---|---|---|---|---|---|---|
 | | Leche desnatada sin lactosa (Kirkland) | 18 l | 2 packs de 9 × 1 l | 15,18 € | 0,84 € | **< 0,91 €/l** | Ticket Costco 29/09 · Lidl 26/11/2026 | Batido de él (15,5 l) y casa |
 
