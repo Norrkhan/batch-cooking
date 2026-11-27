@@ -24,3 +24,5 @@ Se lee antes de proponer cualquier receta o menú. Las reglas **obligatorias** n
 - Económicos: priorizar productos de temporada, cortes baratos y compras a granel.
 - Variedad: no repetir el mismo plato más de 2 veces por semana.
 - Los gustos se irán afinando con las notas (1–5) de cada plato en `historial.md`.
+- **A ella no le gusta el pescado blanco en salsa** (merluza, bacalao): lo encuentra de sabor fuerte. El calamar sí le gusta (octubre de 2026).
+- **Evitar el limón como sabor principal** en las cenas de ella (octubre de 2026).
